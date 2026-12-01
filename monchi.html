@@ -1,0 +1,940 @@
+!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monchifresas | 프레사 - Tienda Oficial de Fresas con Crema & Mochis Japoneses</title>
+    
+    <!-- Meta Tags para posicionamiento en Google (SEO) -->
+    <meta name="description" content="Monchifresas - La mejor tienda de postres japoneses. Fresas con crema artesanal, Ichigo Daifuku Mochi, matcha y combos kawaii. Pedidos a domicilio y sucursales en CDMX.">
+    <meta name="keywords" content="Monchifresas, Fresas con crema, Mochis, Ichigo Daifuku, postres japoneses, comida kawaii, Japonshop CDMX">
+    <meta name="author" content="Monchifresas Inc.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags para compartir en Google / Redes Sociales -->
+    <meta property="og:title" content="Monchifresas | Postres Japoneses & Fresas con Crema">
+    <meta property="og:description" content="Pide tus Fresas con Crema y Mochis favoritos desde nuestra app o sitio web oficial.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80">
+    <meta property="og:type" content="website">
+
+    <!-- Schema.org Data para Google Search -->
+    <script bo.type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Monchifresas",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "description": "Especialistas en Fresas con Crema Japonesas y Mochis artesanal.",
+      "servesCuisine": "Japanese Desserts",
+      "priceRange": "$$"
+    }
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Zen Maru Gothic & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        japon: {
+                            red: '#E60012',
+                            pink: '#FF69B4',
+                            lightpink: '#FFF0F5',
+                            cream: '#FFF9F2',
+                            yellow: '#FFCC00',
+                            peach: '#FFB7C5',
+                            dark: '#222222',
+                            mint: '#20B2AA'
+                        }
+                    },
+                    fontFamily: {
+                        zen: ['"Zen Maru Gothic"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar {
+            width: 9px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFF0F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF69B4;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #E60012;
+        }
+        .kawaii-badge {
+            background: linear-gradient(135deg, #FF69B4, #E60012);
+        }
+        .banner-glow {
+            box-shadow: 0 0 20px rgba(230, 0, 18, 0.25);
+        }
+        .flash-ribbon {
+            clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: 200%;
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-japon-cream text-japon-dark font-sans selection:bg-japon-pink selection:text-white">
+
+    <!-- Ticker Bar Japonshop Style -->
+    <div class="bg-japon-red text-white text-xs font-bold py-1.5 overflow-hidden relative shadow-inner">
+        <div class="animate-marquee whitespace-nowrap flex items-center gap-8">
+            <span> PROMO JAPONSHOP! 15% de Descuento con el cdigo <span class="bg-japon-yellow text-japon-dark px-2 py-0.5 rounded font-black">KAWAII15</span> </span>
+            <span> Martes de 2x1 en Mochis de Fresa Ichigo Daifuku </span>
+            <span>🍓 Envíos Gratis en compras mayores a $299 MXN 🍓</span>
+            <span> Flash Deals activa: Descuentos de hasta 30% en Combos Pareja </span>
+            <!-- Duplicate for infinite marquee effect -->
+            <span> PROMO JAPONSHOP! 15% de Descuento con el cdigo <span class="bg-japon-yellow text-japon-dark px-2 py-0.5 rounded font-black">KAWAII15</span> </span>
+            <span> Martes de 2x1 en Mochis de Fresa Ichigo Daifuku </span>
+            <span>🍓 Envíos Gratis en compras mayores a $299 MXN 🍓</span>
+            <span> Flash Deals activa: Descuentos de hasta 30% en Combos Pareja </span>
+        </div>
+    </div>
+
+    <!-- Header & Navigation Bar -->
+    <header class="bg-white border-b-4 border-japon-pink sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-4">
+                
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 bg-japon-pink rounded-2xl flex items-center justify-center text-2xl shadow-md group-hover:scale-110 transition-transform">
+                        🍓
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-zen text-2xl font-black text-japon-red tracking-tight">Monchifresas</span>
+                            <span class="text-[10px] bg-japon-yellow text-japon-dark px-2 py-0.5 rounded-full font-bold">チ</span>
+                        </div>
+                        <p class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Fresas con Crema & Mochis Store</p>
+                    </div>
+                </a>
+
+                <!-- Search Bar E-commerce Style -->
+                <div class="hidden md:flex flex-1 max-w-md mx-4">
+                    <div class="relative w-full">
+                        <input type="text" id="search-input" onkeyup="searchMenu()" placeholder="Buscar Fresas con Crema, Mochis, Combos..." class="w-full bg-japon-lightpink/50 border-2 border-japon-pink rounded-full py-2 pl-4 pr-10 text-xs font-semibold focus:outline-none focus:bg-white focus:border-japon-red">
+                        <button class="absolute right-3 top-1/2 -translate-y-1/2 text-japon-red text-sm">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Menu Action Icons -->
+                <div class="flex items-center gap-3">
+                    <a href="#app-download" class="hidden xl:flex items-center gap-1.5 bg-japon-lightpink hover:bg-pink-100 text-japon-red text-xs font-bold px-3 py-2 rounded-xl transition-all border border-japon-pink">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <span>Descargar App</span>
+                    </a>
+
+                    <a href="#promos" class="hidden sm:flex items-center gap-1 bg-japon-yellow hover:bg-yellow-400 text-japon-dark text-xs font-black px-3 py-2 rounded-xl transition-all shadow-sm">
+                        <span> Ofertas Flash</span>
+                    </a>
+
+                    <button onclick="toggleCart()" class="relative bg-japon-red hover:bg-red-700 text-white font-bold px-4 py-2.5 rounded-2xl flex items-center gap-2 shadow-lg transition-transform hover:scale-105">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="hidden sm:inline font-zen">Carrito</span>
+                        <span id="cart-count" class="bg-japon-yellow text-japon-dark text-xs w-5 h-5 rounded-full flex items-center justify-center font-black">0</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Hero Banner Section Japonshop Inspired -->
+    <section class="py-6 px-4 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            
+            <!-- Main Hero Carousel/Banner -->
+            <div class="lg:col-span-8 bg-gradient-to-r from-pink-500 via-red-500 to-rose-400 rounded-3xl p-6 md:p-8 text-white relative overflow-hidden shadow-xl flex flex-col justify-between min-h-[320px]">
+                <div class="absolute -right-10 -bottom-10 opacity-20 text-[180px] pointer-events-none font-black">
+                    🍓
+                </div>
+
+                <div class="relative z-10 max-w-md">
+                    <span class="bg-japon-yellow text-japon-dark font-black text-xs px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-3">
+                         Gran Estreno Japons
+                    </span>
+                    <h1 class="font-zen text-3xl sm:text-5xl font-black leading-tight">
+                        Las autnticas Fresas con Crema & Mochis!
+                    </h1>
+                    <p class="text-xs sm:text-sm mt-2 text-pink-100 font-medium">
+                        Recetas exclusivas con crema batida japonesa Uji, fresas hidropnicas y masa mochi tradicional hecha diariamente.
+                    </p>
+                </div>
+
+                <div class="relative z-10 mt-6 flex flex-wrap items-center gap-3">
+                    <a href="#menu" class="bg-white text-japon-red font-black text-xs sm:text-sm px-6 py-3 rounded-2xl shadow-md hover:bg-japon-yellow hover:text-japon-dark transition-all">
+                        🛒 Ver Catlogo de Postres
+                    </a>
+                    <span class="text-xs bg-black/30 px-3 py-2 rounded-xl backdrop-blur-sm border border-white/20 font-bold">
+                         Coupon: <span class="text-japon-yellow">MONCHI2026</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Side Ad Banner Cards (Japonshop Offers) -->
+            <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                
+                <!-- Ad Card 1 -->
+                <div class="bg-white border-2 border-japon-pink p-4 rounded-3xl shadow-sm flex items-center justify-between gap-3 relative overflow-hidden hover:border-japon-red transition-all">
+                    <div class="space-y-1">
+                        <span class="bg-red-100 text-japon-red font-bold text-[10px] px-2 py-0.5 rounded-md">OFERTA 2X1</span>
+                        <h3 class="font-zen font-black text-sm text-japon-dark">Martes de Ichigo Mochi</h3>
+                        <p class="text-[11px] text-gray-500">Pides 1 paquete y te llevas el 2do gratis.</p>
+                        <button onclick="filterMenu('mochi')" class="text-xs font-bold text-japon-red underline">Ver Mochis →</button>
+                    </div>
+                    <div class="text-4xl bg-japon-lightpink p-3 rounded-2xl">
+                        
+                    </div>
+                </div>
+
+                <!-- Ad Card 2 -->
+                <div class="bg-gradient-to-br from-yellow-100 to-amber-50 border-2 border-japon-yellow p-4 rounded-3xl shadow-sm flex items-center justify-between gap-3 relative overflow-hidden hover:scale-[1.02] transition-transform">
+                    <div class="space-y-1">
+                        <span class="bg-japon-yellow text-japon-dark font-black text-[10px] px-2 py-0.5 rounded-md">COMBO PAREJA</span>
+                        <h3 class="font-zen font-black text-sm text-japon-dark">Pack Fresas + Mochi</h3>
+                        <p class="text-[11px] text-gray-600">Ahorra $40 MXN en combo especial.</p>
+                        <button onclick="addToCart('p7')" class="bg-japon-red text-white text-[10px] font-bold px-3 py-1 rounded-lg">Aadir $160</button>
+                    </div>
+                    <div class="text-4xl bg-white p-3 rounded-2xl shadow-sm">
+                        🍓
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Flash Deal Countdown Ribbon -->
+    <section id="promos" class="max-w-7xl mx-auto px-4 my-4">
+        <div class="bg-japon-dark text-white rounded-2xl p-4 flex flex-col md:flex-row items-center justify-between gap-4 border-2 border-japon-yellow shadow-lg">
+            <div class="flex items-center gap-3">
+                <span class="text-2xl animate-bounce"></span>
+                <div>
+                    <h3 class="font-zen font-black text-base text-japon-yellow">OFERTAS FLASH DEL DÍA</h3>
+                    <p class="text-xs text-gray-300">Descuentos especiales por tiempo limitado en fresas y mochis seleccionados</p>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="flex items-center gap-2 font-mono text-xs font-bold">
+                <span class="text-gray-400">Termina en:</span>
+                <span id="timer-hours" class="bg-japon-red text-white px-2.5 py-1 rounded-lg text-sm">04</span> :
+                <span id="timer-minutes" class="bg-japon-red text-white px-2.5 py-1 rounded-lg text-sm">28</span> :
+                <span id="timer-seconds" class="bg-japon-red text-white px-2.5 py-1 rounded-lg text-sm">45</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main E-Commerce Catalog Section -->
+    <section id="menu" class="py-8 max-w-7xl mx-auto px-4">
+        
+        <!-- Category Filter Tabs (Strictly Fresas con Crema & Mochis) -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8 border-b-2 border-japon-pink/30 pb-4">
+            <div>
+                <span class="text-japon-red font-bold text-xs uppercase tracking-widest">Catlogo Oficial</span>
+                <h2 class="font-zen text-2xl sm:text-3xl font-black text-japon-dark">Especialidades Kawaii</h2>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+                <button onclick="filterMenu('all')" class="cat-btn active bg-japon-red text-white px-5 py-2 rounded-full font-bold text-xs shadow-md transition-all" data-category="all">
+                     Todos
+                </button>
+                <button onclick="filterMenu('fresas')" class="cat-btn bg-white hover:bg-japon-lightpink text-japon-dark border-2 border-japon-pink px-5 py-2 rounded-full font-bold text-xs transition-all" data-category="fresas">
+                    🍓 Fresas con Crema
+                </button>
+                <button onclick="filterMenu('mochi')" class="cat-btn bg-white hover:bg-japon-lightpink text-japon-dark border-2 border-japon-pink px-5 py-2 rounded-full font-bold text-xs transition-all" data-category="mochi">
+                     Mochis & Daifuku
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Grid Container -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Dynamically injected via JavaScript -->
+        </div>
+
+    </section>
+
+    <!-- Promotional Ad Banner Section -->
+    <section class="max-w-7xl mx-auto px-4 my-10">
+        <div class="bg-gradient-to-r from-pink-100 via-rose-100 to-amber-100 border-2 border-japon-pink rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl shadow-md border border-japon-pink">
+                    🎁
+                </div>
+                <div>
+                    <span class="bg-japon-red text-white text-[10px] font-bold px-2 py-0.5 rounded-full">ANUNCIO PUBLICITARIO</span>
+                    <h3 class="font-zen text-xl font-black text-japon-dark mt-1">¿Tienes un evento o reunin Kawaii?</h3>
+                    <p class="text-xs text-gray-600 mt-0.5">Preparamos banquetes de Mochis y vasos de Fresas con Crema personalizados para tus fiestas.</p>
+                </div>
+            </div>
+            <button onclick="sendWhatsAppBanquet()" class="whitespace-nowrap bg-japon-red hover:bg-red-700 text-white font-black text-xs px-6 py-3 rounded-2xl shadow-md transition-all">
+                 Cotizar Banquete por WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <!-- Branch Location & Google Maps Section -->
+    <section id="sucursales" class="py-12 bg-white border-y-2 border-japon-pink/30">
+        <div class="max-w-7xl mx-auto px-4">
+            
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-japon-red font-bold text-xs uppercase tracking-widest">Encuntranos</span>
+                <h2 class="font-zen text-2xl sm:text-4xl font-black text-japon-dark mt-1">Nuestras Sucursales Monchifresas</h2>
+                <p class="text-xs sm:text-sm text-gray-500 mt-1">Selecciona tu sucursal ms cercana para pedir recoleccin o envío a domicilio</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                
+                <!-- Branch Selector Cards -->
+                <div class="lg:col-span-5 space-y-3">
+                    
+                    <div id="branch-roma" onclick="selectBranch('roma')" class="branch-card cursor-pointer bg-japon-lightpink border-2 border-japon-red p-4 rounded-2xl transition-all shadow-sm">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="bg-japon-red text-white text-[9px] font-black px-2 py-0.5 rounded">PRINCIPAL</span>
+                                <h3 class="font-zen font-bold text-base text-japon-dark mt-1">Sucursal Roma Norte</h3>
+                                <p class="text-xs text-gray-600"><i class="fa-solid fa-location-dot text-japon-red mr-1"></i> Av. Alvaro Obregn 120, Roma Norte, CDMX</p>
+                            </div>
+                            <i class="fa-solid fa-circle-check text-japon-red text-lg"></i>
+                        </div>
+                        <div class="mt-3 pt-2 border-t border-japon-pink/40 flex justify-between text-[11px] text-gray-500 font-semibold">
+                            <span><i class="fa-regular fa-clock mr-1"></i> 11:00 AM - 9:00 PM</span>
+                            <span><i class="fa-solid fa-phone mr-1"></i> 55 1122 3344</span>
+                        </div>
+                    </div>
+
+                    <div id="branch-coyoacan" onclick="selectBranch('coyoacan')" class="branch-card cursor-pointer bg-white border-2 border-gray-200 hover:border-japon-pink p-4 rounded-2xl transition-all">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="bg-japon-yellow text-japon-dark text-[9px] font-black px-2 py-0.5 rounded">POPULAR</span>
+                                <h3 class="font-zen font-bold text-base text-japon-dark mt-1">Sucursal Coyoacn</h3>
+                                <p class="text-xs text-gray-600"><i class="fa-solid fa-location-dot text-japon-red mr-1"></i> Calle Ignacio Allende 28, Del Carmen, Coyoacn</p>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-2 border-t border-gray-100 flex justify-between text-[11px] text-gray-500 font-semibold">
+                            <span><i class="fa-regular fa-clock mr-1"></i> 11:30 AM - 9:30 PM</span>
+                            <span><i class="fa-solid fa-phone mr-1"></i> 55 5566 7788</span>
+                        </div>
+                    </div>
+
+                    <div id="branch-centro" onclick="selectBranch('centro')" class="branch-card cursor-pointer bg-white border-2 border-gray-200 hover:border-japon-pink p-4 rounded-2xl transition-all">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="bg-japon-mint text-white text-[9px] font-black px-2 py-0.5 rounded">NUEVA</span>
+                                <h3 class="font-zen font-bold text-base text-japon-dark mt-1">Sucursal Centro Histrico</h3>
+                                <p class="text-xs text-gray-600"><i class="fa-solid fa-location-dot text-japon-red mr-1"></i> Calle Madero 45, Centro Histrico, CDMX</p>
+                            </div>
+                        </div>
+                        <div class="mt-3 pt-2 border-t border-gray-100 flex justify-between text-[11px] text-gray-500 font-semibold">
+                            <span><i class="fa-regular fa-clock mr-1"></i> 10:00 AM - 8:30 PM</span>
+                            <span><i class="fa-solid fa-phone mr-1"></i> 55 9988 7766</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Google Maps Frame -->
+                <div class="lg:col-span-7 bg-white p-3 rounded-3xl border-2 border-japon-pink/40 shadow-md">
+                    <div class="relative h-[340px] rounded-2xl overflow-hidden">
+                        <iframe id="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.6!2d-99.16!3d19.41!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI0JzM2LjAiTiA5OcKwMDknMzYuMCJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        
+                        <div class="absolute bottom-3 left-3 right-3 bg-white/95 p-3 rounded-xl border border-japon-pink flex justify-between items-center shadow-md">
+                            <div>
+                                <h4 id="map-branch-title" class="font-zen font-bold text-xs text-japon-dark">Sucursal Roma Norte</h4>
+                                <p id="map-branch-desc" class="text-[10px] text-gray-500">Av. Alvaro Obregn 120, Roma Norte, CDMX</p>
+                            </div>
+                            <a id="map-link" href="https://maps.google.com" target="_blank" class="bg-japon-red text-white text-[10px] font-bold px-3 py-1.5 rounded-lg">
+                                Abrir GPS
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Aesthetic Instagram Section -->
+    <section class="py-12 max-w-7xl mx-auto px-4">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8">
+            <div>
+                <span class="text-japon-pink font-bold text-xs uppercase tracking-widest">#MonchifresasMoments</span>
+                <h2 class="font-zen text-2xl font-black text-japon-dark">Instagram @monchifresas_oficial</h2>
+            </div>
+            <a href="https://instagram.com" target="_blank" class="bg-gradient-to-r from-purple-500 via-pink-500 to-yellow-500 text-white font-black text-xs px-5 py-2.5 rounded-xl shadow-md flex items-center gap-2">
+                <i class="fa-brands fa-instagram text-base"></i> Seguir en Instagram
+            </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="group relative rounded-2xl overflow-hidden aspect-square border-2 border-japon-pink/30 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80" alt="Instagram 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-3 text-xs font-bold">
+                    <span>❤ 1.2k</span>
+                    <span>💬 48</span>
+                </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-square border-2 border-japon-pink/30 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=500&q=80" alt="Instagram 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-3 text-xs font-bold">
+                    <span>❤ 2.4k</span>
+                    <span>💬 92</span>
+                </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-square border-2 border-japon-pink/30 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=500&q=80" alt="Instagram 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-3 text-xs font-bold">
+                    <span>❤ 890</span>
+                    <span>💬 31</span>
+                </div>
+            </div>
+
+            <div class="group relative rounded-2xl overflow-hidden aspect-square border-2 border-japon-pink/30 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" alt="Instagram 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-3 text-xs font-bold">
+                    <span>❤ 3.1k</span>
+                    <span>💬 120</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Download Banner (Google Play Store & App Store) -->
+    <section id="app-download" class="py-10 max-w-7xl mx-auto px-4">
+        <div class="bg-gradient-to-br from-japon-dark via-gray-900 to-black text-white rounded-3xl p-6 sm:p-10 border-2 border-japon-pink shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="max-w-lg space-y-3 z-10">
+                <span class="bg-japon-pink text-white font-black text-[10px] px-3 py-1 rounded-full uppercase tracking-wider inline-block">
+                     DISPONIBLE EN TU CELULAR!
+                </span>
+                <h2 class="font-zen text-2xl sm:text-4xl font-black text-white leading-tight">
+                    Descarga la App de <span class="text-japon-yellow">Monchifresas</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-300">
+                    Pide tus Fresas con Crema y Mochis con 1-Click, acumula puntos MonchiPoints, recibe notificaciones de ofertas relmpago y cupones exclusivos.
+                </p>
+                
+                <!-- Store Badges -->
+                <div class="flex flex-wrap gap-3 pt-3">
+                    <!-- Google Play Store Button -->
+                    <a href="https://play.google.com" target="_blank" onclick="showToast('Redirigiendo a Google Play Store...')" class="bg-white/10 hover:bg-white/20 border border-white/20 px-4 py-2.5 rounded-2xl flex items-center gap-3 transition-all">
+                        <i class="fa-brands fa-google-play text-2xl text-green-400"></i>
+                        <div class="text-left">
+                            <span class="block text-[9px] uppercase tracking-wider text-gray-400">Disponible en</span>
+                            <span class="font-bold text-xs text-white">Google Play</span>
+                        </div>
+                    </a>
+
+                    <!-- Apple App Store Button -->
+                    <a href="https://apple.com/app-store" target="_blank" onclick="showToast('Redirigiendo a Apple App Store...')" class="bg-white/10 hover:bg-white/20 border border-white/20 px-4 py-2.5 rounded-2xl flex items-center gap-3 transition-all">
+                        <i class="fa-brands fa-apple text-2xl text-white"></i>
+                        <div class="text-left">
+                            <span class="block text-[9px] uppercase tracking-wider text-gray-400">Consíguelo en el</span>
+                            <span class="font-bold text-xs text-white">App Store</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Phone Graphic -->
+            <div class="relative z-10 flex-shrink-0 bg-japon-pink/20 p-6 rounded-3xl border border-japon-pink/40 backdrop-blur-sm text-center">
+                <div class="text-6xl mb-2 animate-bounce"></div>
+                <span class="bg-japon-yellow text-japon-dark text-xs font-black px-3 py-1 rounded-full">
+                    ⭐ 4.9 / 5.0 Rating
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer Modal -->
+    <div id="cart-modal" class="fixed inset-0 z-50 hidden transition-all">
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+
+        <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
+            <div class="w-screen max-w-md bg-white shadow-2xl flex flex-col">
+                
+                <!-- Cart Header -->
+                <div class="p-4 bg-japon-red text-white flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">🍓</span>
+                        <h2 class="font-zen font-bold text-lg">Tu Carrito Monchifresas</h2>
+                    </div>
+                    <button onclick="toggleCart()" class="text-white hover:text-japon-yellow text-xl">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Branch Pickup Selector in Cart -->
+                <div class="p-3 bg-japon-lightpink border-b border-japon-pink/30">
+                    <label class="block text-[11px] font-bold text-gray-700 mb-1">📍 Sucursal para Recoger / Envío:</label>
+                    <select id="cart-branch-select" onchange="updateCartBranch(this.value)" class="w-full bg-white border border-japon-pink rounded-xl text-xs p-2 font-bold focus:outline-none">
+                        <option value="roma">Sucursal Roma Norte (CDMX)</option>
+                        <option value="coyoacan">Sucursal Coyoacn (CDMX)</option>
+                        <option value="centro">Sucursal Centro Histrico (CDMX)</option>
+                    </select>
+                </div>
+
+                <!-- Coupon Discount Code Input -->
+                <div class="p-3 bg-gray-50 border-b border-gray-100 flex gap-2">
+                    <input type="text" id="coupon-code" placeholder="Cdigo (ej. KAWAII15)" class="uppercase border border-gray-300 rounded-xl px-3 py-1.5 text-xs flex-1 focus:outline-none focus:border-japon-red">
+                    <button onclick="applyCoupon()" class="bg-japon-dark text-white text-xs font-bold px-3 py-1.5 rounded-xl hover:bg-black">
+                        Aplicar
+                    </button>
+                </div>
+
+                <!-- Items Container -->
+                <div id="cart-items" class="flex-1 overflow-y-auto p-4 space-y-3">
+                    <!-- Dynamic rendering -->
+                </div>
+
+                <!-- Cart Summary Footer -->
+                <div class="p-5 bg-gray-50 border-t border-gray-200 space-y-3">
+                    <div class="space-y-1 text-xs">
+                        <div class="flex justify-between text-gray-600">
+                            <span>Subtotal:</span>
+                            <span id="cart-subtotal">$0.00 MXN</span>
+                        </div>
+                        <div id="discount-row" class="flex justify-between text-japon-red font-bold hidden">
+                            <span>Descuento (Cupn):</span>
+                            <span id="cart-discount">-$0.00 MXN</span>
+                        </div>
+                        <div class="flex justify-between text-gray-600">
+                            <span>Costo de Envío:</span>
+                            <span id="cart-shipping">$25.00 MXN</span>
+                        </div>
+                        <div class="flex justify-between text-sm font-black text-japon-dark pt-2 border-t border-gray-200">
+                            <span>TOTAL:</span>
+                            <span id="cart-total" class="text-japon-red">$0.00 MXN</span>
+                        </div>
+                    </div>
+
+                    <button onclick="sendWhatsAppOrder()" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 rounded-2xl shadow-lg flex items-center justify-center gap-2 transition-all">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Confirmar Pedido WhatsApp
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 bg-japon-dark text-white text-xs font-bold px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-2 transform translate-y-20 opacity-0 transition-all pointer-events-none">
+        <span></span>
+        <span id="toast-text">Producto agregado al carrito</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t-4 border-japon-pink py-8 text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-3">
+            <div class="flex items-center justify-center gap-2 font-zen text-lg font-black text-japon-red">
+                <span>🍓</span> Monchifresas 프레sa Official Store
+            </div>
+            <p>Especialistas en Fresas con Crema Japonesas & Mochis Artesanales.</p>
+            <div class="flex justify-center gap-4 text-gray-400 text-xs py-1">
+                <a href="https://google.com" target="_blank" class="hover:text-japon-red"><i class="fa-brands fa-google"></i> Indexado en Google Search</a>
+                <span></span>
+                <a href="#app-download" class="hover:text-japon-red"><i class="fa-brands fa-google-play"></i> Play Store</a>
+                <span></span>
+                <a href="#app-download" class="hover:text-japon-red"><i class="fa-brands fa-apple"></i> App Store</a>
+            </div>
+            <p class="text-[11px] text-gray-400">&copy; 2026 Monchifresas Store. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // STRICT PRODUCT CATALOG: ONLY FRESAS CON CREMA & MOCHIS
+        const products = [
+            {
+                id: 'p1',
+                name: 'Fresas con Crema Clsicas Kawaii',
+                category: 'fresas',
+                price: 85,
+                discountPrice: 75,
+                image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80',
+                badge: 'Top Ventas',
+                badgeBg: 'bg-japon-red',
+                desc: 'Fresas frescas, crema artesanal estilo japons, leche condensada y chispas de galleta.'
+            },
+            {
+                id: 'p2',
+                name: 'Ichigo Daifuku Mochi de Fresa',
+                category: 'mochi',
+                price: 110,
+                discountPrice: 95,
+                image: 'https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=500&q=80',
+                badge: 'Oferta Flash',
+                badgeBg: 'bg-japon-yellow text-japon-dark',
+                desc: 'Mochi suave relleno de fresa entera jugosa y fina pasta dulce anko.'
+            },
+            {
+                id: 'p3',
+                name: 'Matcha Fresas con Crema Uji',
+                category: 'fresas',
+                price: 95,
+                discountPrice: 95,
+                image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80',
+                badge: 'Edicin Limitada',
+                badgeBg: 'bg-japon-mint',
+                desc: 'Fresas con crema batida infusionada con autntico t Matcha ceremonial importado.'
+            },
+            {
+                id: 'p4',
+                name: 'Mochi de Oreo & Crema',
+                category: 'mochi',
+                price: 90,
+                discountPrice: 80,
+                image: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=500&q=80',
+                badge: 'Kawaii',
+                badgeBg: 'bg-japon-pink',
+                desc: 'Mochi masticable con trozos de galleta Oreo crunch y crema de la casa.'
+            },
+            {
+                id: 'p5',
+                name: 'Sakurafresas Cream Especial',
+                category: 'fresas',
+                price: 105,
+                discountPrice: 105,
+                image: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80',
+                badge: 'Nuevo',
+                badgeBg: 'bg-purple-500',
+                desc: 'Fresas con crema de cerezo Sakura, perlas de gelatina y sirope de chocolate blanco.'
+            },
+            {
+                id: 'p6',
+                name: 'Pack Variado MonchiMochi (4 pzas)',
+                category: 'mochi',
+                price: 150,
+                discountPrice: 130,
+                image: 'https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=500&q=80',
+                badge: 'Pack Ahorro',
+                badgeBg: 'bg-japon-red',
+                desc: 'Incluye 2 Mochis de fresa Ichigo, 1 Mochi Matcha y 1 Mochi de Chocolate.'
+            },
+            {
+                id: 'p7',
+                name: 'Combo Pareja Monchifresas',
+                category: 'fresas',
+                price: 195,
+                discountPrice: 160,
+                image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=80',
+                badge: 'Combo 30% OFF',
+                badgeBg: 'bg-japon-yellow text-japon-dark',
+                desc: '1 Vaso Grande de Fresas con Crema Clsicas + 2 Mochis de Fresa a elegir.'
+            }
+        ];
+
+        // State Store
+        let cart = [];
+        let discountPercent = 0;
+        let selectedBranch = 'roma';
+
+        // Render Products
+        function renderProducts(filter = 'all', searchQuery = '') {
+            const container = document.getElementById('product-grid');
+            container.innerHTML = '';
+
+            let filtered = filter === 'all' 
+                ? products 
+                : products.filter(p => p.category === filter);
+
+            if (searchQuery.trim() !== '') {
+                filtered = filtered.filter(p => p.name.toLowerCase().includes(searchQuery.toLowerCase()));
+            }
+
+            filtered.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-3xl border-2 border-japon-pink/30 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group';
+                
+                const hasDiscount = p.discountPrice < p.price;
+
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-48 overflow-hidden bg-japon-lightpink">
+                            <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 text-white text-[10px] font-black px-2.5 py-1 rounded-full shadow-md ${p.badgeBg}">
+                                ${p.badge}
+                            </span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-zen font-bold text-base text-japon-dark leading-snug">${p.name}</h3>
+                            <p class="text-[11px] text-gray-500 mt-1 line-clamp-2">${p.desc}</p>
+                            
+                            <div class="mt-3 flex items-center gap-2">
+                                <span class="font-zen font-black text-lg text-japon-red">$${p.discountPrice} MXN</span>
+                                ${hasDiscount ? `<span class="text-xs text-gray-400 line-through font-bold">$${p.price}</span>` : ''}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 pt-0">
+                        <button onclick="addToCart('${p.id}')" class="w-full bg-japon-pink hover:bg-japon-red text-white font-black text-xs py-2.5 rounded-xl transition-all flex items-center justify-center gap-2 shadow-sm">
+                            <i class="fa-solid fa-cart-plus"></i> Aadir Al Carrito
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function filterMenu(category) {
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.classList.add('bg-japon-red', 'text-white');
+                    btn.classList.remove('bg-white', 'text-japon-dark');
+                } else {
+                    btn.classList.remove('bg-japon-red', 'text-white');
+                    btn.classList.add('bg-white', 'text-japon-dark');
+                }
+            });
+            renderProducts(category);
+        }
+
+        function searchMenu() {
+            const query = document.getElementById('search-input').value;
+            renderProducts('all', query);
+        }
+
+        // Cart Actions
+        function addToCart(id) {
+            const product = products.find(p => p.id === id);
+            const item = cart.find(i => i.id === id);
+
+            if (item) {
+                item.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+
+            updateCartUI();
+            showToast(`${product.name} agregado!`);
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const totalEl = document.getElementById('cart-total');
+
+            const totalCount = cart.reduce((acc, i) => acc + i.qty, 0);
+            cartCount.textContent = totalCount;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-10 text-gray-400">
+                        <span class="text-4xl block mb-2"></span>
+                        <p class="font-bold">Tu carrito est vacío</p>
+                        <p class="text-xs">Agrega tus Fresas con Crema o Mochis favoritos!</p>
+                    </div>
+                `;
+                subtotalEl.textContent = '$0.00 MXN';
+                totalEl.textContent = '$25.00 MXN';
+                return;
+            }
+
+            container.innerHTML = '';
+            let subtotal = 0;
+
+            cart.forEach(item => {
+                const itemTotal = item.discountPrice * item.qty;
+                subtotal += itemTotal;
+
+                const div = document.createElement('div');
+                div.className = 'flex items-center gap-3 bg-japon-lightpink/40 p-2.5 rounded-2xl border border-japon-pink/30';
+                div.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}" class="w-14 h-14 object-cover rounded-xl">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-zen font-bold text-xs text-japon-dark truncate">${item.name}</h4>
+                        <p class="text-xs font-bold text-japon-red">$${item.discountPrice} MXN</p>
+                        <div class="flex items-center gap-2 mt-1">
+                            <button onclick="changeQty('${item.id}', -1)" class="w-5 h-5 bg-white border rounded text-xs font-bold">-</button>
+                            <span class="text-xs font-bold">${item.qty}</span>
+                            <button onclick="changeQty('${item.id}', 1)" class="w-5 h-5 bg-white border rounded text-xs font-bold">+</button>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <span class="font-bold text-xs">$${itemTotal}</span>
+                        <button onclick="removeItem('${item.id}')" class="block text-gray-400 hover:text-red-500 text-xs mt-1 ml-auto">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                container.appendChild(div);
+            });
+
+            const discountAmount = (subtotal * discountPercent) / 100;
+            if (discountPercent > 0) {
+                document.getElementById('discount-row').classList.remove('hidden');
+                document.getElementById('cart-discount').textContent = `-$${discountAmount.toFixed(2)} MXN`;
+            } else {
+                document.getElementById('discount-row').classList.add('hidden');
+            }
+
+            const finalTotal = (subtotal - discountAmount) + 25;
+            subtotalEl.textContent = `$${subtotal.toFixed(2)} MXN`;
+            totalEl.textContent = `$${finalTotal.toFixed(2)} MXN`;
+        }
+
+        function changeQty(id, delta) {
+            const item = cart.find(i => i.id === id);
+            if (item) {
+                item.qty += delta;
+                if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+            }
+            updateCartUI();
+        }
+
+        function removeItem(id) {
+            cart = cart.filter(i => i.id !== id);
+            updateCartUI();
+        }
+
+        function applyCoupon() {
+            const code = document.getElementById('coupon-code').value.trim().toUpperCase();
+            if (code === 'KAWAII15' || code === 'MONCHI2026') {
+                discountPercent = 15;
+                showToast('Cupn del 15% Aplicado!');
+            } else {
+                showToast('Cdigo de cupn invlido');
+            }
+            updateCartUI();
+        }
+
+        function toggleCart() {
+            document.getElementById('cart-modal').classList.toggle('hidden');
+        }
+
+        // Branch Selection
+        const branchData = {
+            roma: {
+                name: 'Sucursal Roma Norte',
+                desc: 'Av. Alvaro Obregn 120, Roma Norte, CDMX',
+                mapUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.6!2d-99.16!3d19.41!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI0JzM3LjIiTiA5OcKwMTAnMDYuNiJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx'
+            },
+            coyoacan: {
+                name: 'Sucursal Coyoacn',
+                desc: 'Calle Ignacio Allende 28, Del Carmen, Coyoacn',
+                mapUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.1!2d-99.16!3d19.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDIxJzAwLjAiTiA5OcKwMDknMzYuMCJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx'
+            },
+            centro: {
+                name: 'Sucursal Centro Histrico',
+                desc: 'Calle Madero 45, Centro Histrico, CDMX',
+                mapUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.5!2d-99.13!3d19.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI1JzQ4LjAiTiA5OcKwMDgnMDAuMCJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx'
+            }
+        };
+
+        function selectBranch(key) {
+            selectedBranch = key;
+            
+            document.querySelectorAll('.branch-card').forEach(card => {
+                card.classList.remove('bg-japon-lightpink', 'border-japon-red');
+                card.classList.add('bg-white', 'border-gray-200');
+            });
+
+            const active = document.getElementById(`branch-${key}`);
+            if (active) {
+                active.classList.remove('bg-white', 'border-gray-200');
+                active.classList.add('bg-japon-lightpink', 'border-japon-red');
+            }
+
+            const info = branchData[key];
+            document.getElementById('map-branch-title').textContent = info.name;
+            document.getElementById('map-branch-desc').textContent = info.desc;
+            document.getElementById('map-frame').src = info.mapUrl;
+            document.getElementById('cart-branch-select').value = key;
+        }
+
+        function updateCartBranch(val) {
+            selectBranch(val);
+        }
+
+        // WhatsApp Order Generator
+        function sendWhatsAppOrder() {
+            if (cart.length === 0) {
+                alert('Tu carrito est vacío');
+                return;
+            }
+
+            const branchName = branchData[selectedBranch].name;
+            let text = `🍓 *PEDIDO JAPONSHOP - MONCHIFRESAS* 🍓\n`;
+            text += `📍 *Sucursal:* ${branchName}\n\n`;
+            text += `*PRODUCTOS:*\n`;
+
+            let subtotal = 0;
+            cart.forEach(item => {
+                const total = item.discountPrice * item.qty;
+                subtotal += total;
+                text += ` ${item.qty}x ${item.name} ($${total} MXN)\n`;
+            });
+
+            const discount = (subtotal * discountPercent) / 100;
+            const finalTotal = (subtotal - discount) + 25;
+
+            text += `\n *Subtotal:* $${subtotal.toFixed(2)} MXN`;
+            if (discountPercent > 0) {
+                text += `\n🎟 *Descuento Aplicado (${discountPercent}%):* -$${discount.toFixed(2)} MXN`;
+            }
+            text += `\n *Envío:* $25.00 MXN`;
+            text += `\n *TOTAL FINAL:* $${finalTotal.toFixed(2)} MXN\n\n`;
+            text += `Por favor confirmen mi pedido para entrega / recoleccin! `;
+
+            window.open(`https://wa.me/525511223344?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        function sendWhatsAppBanquet() {
+            const text = ` *COTIZACIÓN DE BANQUETE / EVENTO MONCHIFRESAS* \n\nHola, me gustaría recibir ms informacin para cotizar vasos de Fresas con Crema y Mochis para mi evento.`;
+            window.open(`https://wa.me/525511223344?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+
+        // Timer Countdown
+        setInterval(() => {
+            const sec = document.getElementById('timer-seconds');
+            let val = parseInt(sec.textContent) - 1;
+            if (val < 0) val = 59;
+            sec.textContent = val < 10 ? '0' + val : val;
+        }, 1000);
+
+        window.onload = function() {
+            renderProducts('all');
+            updateCartUI();
+        }
+    </script>
+</body>
+</html>
